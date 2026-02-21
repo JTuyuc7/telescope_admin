@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090148203252",
+    "project_id": "f-shop-t",
+    "storage_bucket": "f-shop-t.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090148203252:android:00115905c50c038d3c7ca1",
+        "android_client_info": {
+          "package_name": "com.example.shop_t"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFCGd9TeHJ9Ks7Mt46R-cOIwQxopdSwiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
